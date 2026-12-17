@@ -29,12 +29,14 @@
 ### 安卓手机
 
 - **FlClash**（推荐）：[点击下载 APK](https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-android-arm64.apk)（v0.9.6）
+- **Clash Mi**（Clash 内核，界面简单）：[点击下载 APK](https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_android_arm64-v8a.apk)（v1.0.34.2003）
 - **Karing**（备选）：[点击下载 APK](https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_arm64-v8a.apk)
 
 下载后点开安装。手机若提示「禁止安装未知应用」，按提示允许浏览器安装即可，这是工具官方发布的原包。
 
 ### iPhone / iPad
 
+- **Clash Mi**（免费，Clash 内核）：[App Store 下载](https://apps.apple.com/us/app/clash-mi/id6744321968)
 - **Karing**（免费）：[App Store 下载](https://apps.apple.com/us/app/karing/id6472431552)
 
 注意：**国区 Apple ID 在 App Store 里搜不到任何代理工具**，需要用美区（或其他非国区）Apple ID 登录 App Store 才能下载。Shadowrocket（小火箭）也可以用，付费 2.99 美元，同样需要美区 ID。
@@ -61,6 +63,12 @@
 1. 打开 Karing，点添加配置（**+** 号）。
 2. 选「从 URL 添加」/ 订阅链接。
 3. 粘贴订阅链接，保存。
+
+### Clash Mi（安卓 / iPhone）
+
+1. 打开 Clash Mi，点「配置」，再点右上角 **+** 号。
+2. 选「从 URL 添加」，粘贴订阅链接，保存。
+3. 回到配置列表，点一下刚导入的配置选中它。
 
 ### v2rayN（Windows 备选）
 
@@ -90,6 +98,12 @@
 1. 选中导入的配置，打开连接开关。
 2. 首次会请求添加 VPN 配置，点允许（可能要输锁屏密码）。
 3. 选一个节点，打开浏览器验证。
+
+### Clash Mi（安卓 / iPhone）
+
+1. 回到首页，打开连接开关。
+2. 首次会请求添加 VPN 配置，点允许（iPhone 可能要输锁屏密码）。
+3. 点「代理」选一个节点，打开浏览器验证。
 
 ### v2rayN（Windows 备选）
 
