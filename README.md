@@ -2,7 +2,7 @@
 
 买了机场之后怎么用？三步：**下载代理工具 → 粘贴订阅链接 → 打开代理**。照着做就行，不用懂原理。
 
-还没有机场的，可以先看这篇实测笔记选一家：https://github.com/nigewen/vpn_airport-note
+还没有机场的，可以先看这篇实测笔记选一家：[机场使用笔记](https://github.com/nigewen/vpn_airport-note)
 
 ## 先搞懂两个词
 
