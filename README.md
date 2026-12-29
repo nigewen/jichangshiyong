@@ -11,7 +11,7 @@
 
 ## 第一步：下载代理工具（按你的设备任选一个）
 
-下面的链接点击直接下载，是 2026-12-17 时各工具的最新版。以后出了新版，旧链接照样能下、能用；想下最新版，可已安装本文版本后自动更新。
+下面的链接点击直接下载，是 2026-12-29 时各工具的最新版。以后出了新版，旧链接照样能下、能用；想下最新版，可已安装本文版本后自动更新。
 
 ### Windows 电脑
 
@@ -28,9 +28,9 @@
 
 ### 安卓手机
 
-- **FlClash**（推荐）：[点击下载 APK](https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-android-arm64.apk)（v0.9.6）
-- **Clash Mi**（Clash 内核，界面简单）：[点击下载 APK](https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_android_arm64-v8a.apk)（v1.0.34.2003）
-- **Karing**（备选）：[点击下载 APK](https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_arm64-v8a.apk)
+- **FlClash**（推荐）：[点击下载 APK](https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-arm64.apk)（v0.9.7）
+- **Clash Mi**（Clash 内核，界面简单）：[点击下载 APK](https://github.com/KaringX/clashmi/releases/download/v1.0.35.3002/clashmi_1.0.35.3002_android_arm64-v8a.apk)（v1.0.35.3002）
+- **Karing**（备选）：[点击下载 APK](https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_android_arm64-v8a.apk)
 
 下载后点开安装。手机若提示「禁止安装未知应用」，按提示允许浏览器安装即可，这是工具官方发布的原包。
 
